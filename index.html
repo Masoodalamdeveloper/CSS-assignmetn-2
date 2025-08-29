@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Navigation Assignment</title>
+  <style>
+    body {
+      background: url(Images/istockphoto-521262993-612x612.jpg) no-repeat center/cover;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    
+    .bar {
+      background: black;
+      color: white;
+      padding: 15px;
+      width: 80%;
+      max-width: 700px;
+      border-radius: 10px;
+    }
+
+    .bar.middle {
+      max-width: 740px;
+    }
+
+    .left {
+      float: left;
+      font-weight: bold;
+    }
+
+    .right {
+      float: right;
+    }
+
+    .right div {
+      display: inline-block;
+      margin: 0 15px;
+    }
+
+    .btn {
+      background: yellowgreen;
+      color: black;
+      padding: 5px 12px;
+      border-radius: 20px;
+      display: inline-block;
+    }
+
+    
+
+    .btn-outline {
+      border: 2px solid yellowgreen;
+      color: yellowgreen;
+      padding: 5px 12px;
+      border-radius: 20px;
+      display: inline-block;
+      background: transparent;
+    }
+
+    .bar::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="bar">
+    <div class="left">
+    <img src="Images/Professional Technology Logo for DIGITRON with Slogan.jpg" alt="" width="35px" height="35px">
+    </div>
+    <div class="right">
+      <div><u>About us</u></div>
+      <div><u>Portfolio</u></div>
+      <div><u>Services</u></div>
+      <div class="btn">Contact us</div>
+    </div>
+  </div>
+
+  
+  <div class="bar middle">
+    <div class="left">
+     <img src="Images/WhatsApp Image 2025-07-14 at 12.48.56 PM.jpeg" alt="" width="35px" height="35px">   
+    </div>
+    <div class="right">
+      <div class="active"><u>About us</u></div>
+      <div><u>Portfolio</u></div>
+      <div><u>Services</u></div>
+      <div class="btn">Contact us</div>
+    </div>
+  </div>
+
+  
+  <div class="bar">
+    <div class="left">
+        <img src="Images/Professional Technology Logo for DIGITRON with Slogan.jpg" alt="" width="35px" height="35px">
+    </div>
+    <div class="right">
+      <div><u>About us</u></div>
+      <div><u>Portfolio</u></div>
+      <div><u>Services</u></div>
+      <div class="btn">Contact us</div>
+    </div>
+  </div>
+
+</body>
+</html>
